@@ -27,3 +27,6 @@ minima:
     - title: Instagram
       icon: instagram 
       url: "https://instagram.com/monkey_maniu" 
+    - title: Mastodon
+      icon: mastodon 
+      url: "https://social.lol/@maniu"   
