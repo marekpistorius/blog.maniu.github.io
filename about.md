@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: page
 ---
   A passionate Geek from Czechia
   Open-source enthusiast
