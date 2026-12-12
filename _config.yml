@@ -13,7 +13,7 @@ plugins:
   - jekyll-activitypub
 
 minima:
-  skin: classic
+  skin: auto
   nav_pages:  
   - about.md
   - awesome-gimp.md
